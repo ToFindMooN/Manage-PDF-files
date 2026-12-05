@@ -1,0 +1,4 @@
+PySide6>=6.6
+PyMuPDF>=1.24
+send2trash>=1.8
+pypinyin>=0.51
